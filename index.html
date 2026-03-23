@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ky">
+<head>
+    <meta charset="UTF-8">
+    <title>Менин QR Кодум</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+    
+    <style>
+        body { font-family: sans-serif; text-align: center; padding-top: 50px; background-color: #f4f4f4; }
+        #qrcode { margin-top: 20px; display: flex; justify-content: center; }
+        h1 { color: #333; }
+    </style>
+</head>
+<body>
+
+    <h1>Акысыз Wifi</h1>
+    <p>Сканерлеп, шахмат ойноңуз!</p>
+    
+    <div id="qrcode"></div>
+
+    <script>
+        // QR кодду түзүү
+        var qrcode = new QRCode(document.getElementById("qrcode"), {
+            text: "https://www.chess.com/", // Бул жерде тырмакча жабылды
+            width: 250,
+            height: 250,
+            colorDark : "#000000",
+            colorLight : "#ffffff",
+            correctLevel : QRCode.CorrectLevel.H
+        });
+    </script>
+
+</body>
+</html>
